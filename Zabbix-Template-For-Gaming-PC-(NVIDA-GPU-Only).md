@@ -2,6 +2,8 @@ Welcome to the ZabbixTemplateForGamingPC wiki!
 # Summary
 
 This is a Zabbix template designed for use on gaming PCs.
+It is intended to work only on Windows PCs and NVIDA GPUs.
+
 The following information is obtained and displayed on the graph.
 * CPU Usage %
 * GPU Usage %
